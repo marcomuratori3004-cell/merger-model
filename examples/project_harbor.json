@@ -1,0 +1,41 @@
+{
+  "first_year": 2026,
+  "acquirer": {
+    "name": "Meridian Foods",
+    "share_price": 64.00,
+    "diluted_shares": 410.0,
+    "net_income": [1520.0, 1625.0, 1730.0],
+    "ebitda": [3150.0, 3330.0, 3500.0],
+    "net_debt": 5200.0,
+    "cash": 1800.0,
+    "book_value_of_equity": 9800.0
+  },
+  "target": {
+    "name": "Coastal Brands",
+    "share_price": 38.00,
+    "diluted_shares": 120.0,
+    "net_income": [300.0, 324.0, 348.0],
+    "ebitda": [690.0, 735.0, 780.0],
+    "net_debt": 1100.0,
+    "cash": 150.0,
+    "book_value_of_equity": 1900.0
+  },
+  "deal": {
+    "offer_premium": 0.30,
+    "pct_stock": 0.50,
+    "pct_cash_on_hand": 0.15,
+    "cost_of_new_debt": 0.065,
+    "interest_on_cash": 0.035,
+    "tax_rate": 0.25,
+    "refinance_target_debt": true,
+    "synergies_run_rate": 180.0,
+    "synergy_phase_in": [0.4, 0.8, 1.0],
+    "integration_costs": [150.0, 90.0, 30.0],
+    "intangibles_pct_of_premium": 0.30,
+    "intangible_life_years": 12,
+    "advisory_fees": 85.0,
+    "financing_fee_pct": 0.02,
+    "financing_fee_amort_years": 5,
+    "include_integration_costs": false
+  }
+}
